@@ -141,7 +141,7 @@ CHARACTER NOMINATIONS START HERE
 ㅤ✦ㅤ[@riftgifts](https://github.com/riftgifts)ㅤis The Tempest'sㅤAlterㅤ(*APEX LEGENDS*)<br>
 ㅤ✦ㅤ[@decayingcrow](https://github.com/decayingcrow)ㅤis The Tempest'sㅤDavespriteㅤ(*HOMESTUCK*)<br>
 ㅤ✦ㅤ[@darlingcharming](https://github.com/darlingcharming)ㅤis The Tempest'sㅤDarling Charmingㅤ(*EVER AFTER HIGH*)<br>
-ㅤ✦ㅤ[@TheSekondComing](https://github.com/TheSekondComing)ㅤis The Tempest'sㅤThe Second Comingㅤ(*ANIMATION VS. ANIMATOR*)<br>
+ㅤ✦ㅤ[@TheSekondComing](https://github.com/TheSekondComing)ㅤis The Tempest'sㅤThe Second Comingㅤ(*ANIMATOR VS. ANIMATION*)<br>
 ㅤ✦ㅤ[@AppleBurst](https://github.com/AppleBurst)ㅤis The Tempest'sㅤAndreW2002ㅤ(*MINECRAFT ARG BUT THE PROTAGONIST IS A SPEEDRUNNER*)<br>
 ㅤ✦ㅤ[@Flayedrocker](https://github.com/Flayedrocker)ㅤis The Tempest'sㅤKarl Heisenbergㅤ(*RESIDENT EVIL VILLAGE*)<br>
 ㅤ✦ㅤ[@theallengator](https://github.com/theallengator)ㅤis The Tempest'sㅤKaimanㅤ(*DOROHEDORO*)<br>
@@ -376,6 +376,12 @@ CHARACTER NOMINATIONS START HERE
 ㅤ✦ㅤ[@kiwiconiccc](https://github.com/kiwiconiccc)ㅤis The Tempest'sㅤKusuo Saikiㅤ(*THE DISASTROUS LIFE OF SAIKI K.*)<br>
 ㅤ✦ㅤ[@DreamsAndRJX](https://github.com/DreamsAndRJX)ㅤis The Tempest'sㅤAdam Smasherㅤ(*CYBERPUNK*)<br>
 ㅤ✦ㅤ[@ArmaAngelus](https://github.com/ArmaAngelus)ㅤis The Tempest'sㅤPete Wentzㅤ(*FALL OUT BOY, BAND*)<br>
+ㅤ✦ㅤ[@kaangeI](https://github.com/kaangeI)ㅤis The Tempest'sㅤAme-Chan/K-Angelㅤ(*NEEDY STREAMER OVERLOAD*)<br>
+ㅤ✦ㅤ[@monstarszzz](https://github.com/monstarszzz)ㅤis The Tempest'sㅤRick Sanchezㅤ(*RICK AND MORTY*)<br>
+ㅤ✦ㅤ[@doomspiredefense](https://github.com/doomspiredefense)ㅤis The Tempest'sㅤDessaㅤ(*DANDY'S WORLD*)<br>
+ㅤ✦ㅤ[@N0VALIT3](https://github.com/N0VALIT3)ㅤis The Tempest'sㅤMitsiㅤ(*ANIMATOR VS. ANIMATION*)<br>
+ㅤ✦ㅤ[@SouHeroiDoMar](https://github.com/SouHeroiDoMar)ㅤis The Tempest'sㅤPortugalㅤ(*COUNTRYHUMANS/COUNTRYBALLS*)<br>
+ㅤ✦ㅤ[@CinnamonSwirlHaze](https://github.com/CinnamonSwirlHaze)ㅤis The Tempest'sㅤBeeㅤ(*BEE AND PUPPYCAT*)<br>
 
 <!---
 ㅤ✦ㅤ[@username](https://github.com/link)ㅤis The Tempest'sㅤCHARACTERㅤ(*SOURCE*)<br>
