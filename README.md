@@ -87,7 +87,7 @@ NOMINATIONS START HERE
 <img src="https://files.catbox.moe/bgl7xy.png" width="~" height="50" alt="NO[LI]MINATIONS"><br>
 
 $\color{#858074}{\textsf{POPULAR PLAYERSㅤ(200+ FOLLOWERS)}}$<br>
-$\color{#CBC8C0}{\textsf{ㅤ✦ㅤ}}$ [@j777ckpot](https://github.com/j777ckpot)ㅤ[@8-baII](https://github.com/8-baII)ㅤ[@Gamblersi](https://github.com/Gamblersi)ㅤ[@seildirectory](https://github.com/seildirectory)ㅤ[@SONNELLINOENTHUSIAST](https://github.com/SONNELLINOENTHUSIAST)ㅤ[@scottishtwinengines](https://github.com/scottishtwinengines)ㅤ[@raddogs](https://github.com/raddogs)ㅤ[@AcxerSonnellino](https://github.com/AcxerSonnellino)ㅤ[@5orrows](https://github.com/5orrows)ㅤ[@Bigguykoi](https://github.com/Bigguykoi)ㅤ[@Worm-Farmer](https://github.com/Worm-Farmer)ㅤ[@weepinglilies](https://github.com/weepinglilies)ㅤ[@Chemicalshot](https://github.com/Chemicalshot)ㅤ[@burningsins](https://github.com/burningsins)ㅤ[@qnakin](https://github.com/qnakin)ㅤ[@star-employee](https://github.com/star-employee)ㅤ[@kniferrific](https://github.com/kniferrific)ㅤ[@newestalbum](https://github.com/newestalbum)ㅤ[@pupmikaw](https://github.com/pupmikaw)ㅤ[@pupkang](https://github.com/pupkang)ㅤ[@50Ocigarettes](https://github.com/50Ocigarettes)ㅤ[@viimsey](https://github.com/viimsey)ㅤ[@chick-habit](https://github.com/chick-habit)ㅤ[@kyutbie](https://github.com/kyutbie)ㅤ[@l0rdoftheflies](https://github.com/l0rdoftheflies)ㅤ[@nocturnuII](https://github.com/nocturnuII)ㅤ[@chipwhisp](https://github.com/chipwhisp)ㅤ[@nashiranova](https://github.com/nashiranova)<br>
+$\color{#CBC8C0}{\textsf{ㅤ✦ㅤ}}$ [@j777ckpot](https://github.com/j777ckpot)ㅤ[@8-baII](https://github.com/8-baII)ㅤ[@Gamblersi](https://github.com/Gamblersi)ㅤ[@seildirectory](https://github.com/seildirectory)ㅤ[@SONNELLINOENTHUSIAST](https://github.com/SONNELLINOENTHUSIAST)ㅤ[@scottishtwinengines](https://github.com/scottishtwinengines)ㅤ[@raddogs](https://github.com/raddogs)ㅤ[@AcxerSonnellino](https://github.com/AcxerSonnellino)ㅤ[@5orrows](https://github.com/5orrows)ㅤ[@Bigguykoi](https://github.com/Bigguykoi)ㅤ[@Worm-Farmer](https://github.com/Worm-Farmer)ㅤ[@weepinglilies](https://github.com/weepinglilies)ㅤ[@Chemicalshot](https://github.com/Chemicalshot)ㅤ[@burningsins](https://github.com/burningsins)ㅤ[@qnakin](https://github.com/qnakin)ㅤ[@star-employee](https://github.com/star-employee)ㅤ[@kniferrific](https://github.com/kniferrific)ㅤ[@newestalbum](https://github.com/newestalbum)ㅤ[@pupmikaw](https://github.com/pupmikaw)ㅤ[@pupkang](https://github.com/pupkang)ㅤ[@50Ocigarettes](https://github.com/50Ocigarettes)ㅤ[@viimsey](https://github.com/viimsey)ㅤ[@chick-habit](https://github.com/chick-habit)ㅤ[@kyutbie](https://github.com/kyutbie)ㅤ[@l0rdoftheflies](https://github.com/l0rdoftheflies)ㅤ[@nocturnuII](https://github.com/nocturnuII)ㅤ[@chipwhisp](https://github.com/chipwhisp)ㅤ[@nashiranova](https://github.com/nashiranova)ㅤ[@witherduo](https://github.com/witherduo)<br>
 <p align="right">
 <img src="https://files.catbox.moe/cm0gzq.png" width="450" height="~" align="right" alt="NOLI"><br>
 </p>
@@ -192,7 +192,7 @@ CHARACTER NOMINATIONS START HERE
 ㅤ✦ㅤ[@cyb3rzparadise](https://github.com/cyb3rzparadise)ㅤis The Tempest'sㅤThe Roaring Knightㅤ(*DELTARUNE*)<br>
 ㅤ✦ㅤ[@MEETC00PERATIVE](https://github.com/MEETC00PERATIVE)ㅤis The Tempest'sㅤSCP-035ㅤ(*THE SCP FOUNDATION*)<br>
 ㅤ✦ㅤ[@Yunilaili](https://github.com/Yunilaili)ㅤis The Tempest'sㅤXeladragㅤ(*THE VOID CULT, ROBLOX*)<br>
-ㅤ✦ㅤ[@hwobae](https://github.com/hwobae)ㅤis The Tempest'sㅤHwoarangㅤ(*TEKKEN*)<br>
+ㅤ✦ㅤ[@fleshsomnia](https://github.com/fleshsomnia)ㅤis The Tempest'sㅤHwoarangㅤ(*TEKKEN*)<br>
 ㅤ✦ㅤ[@siannkit](https://github.com/siannkit)ㅤis The Tempest'sㅤShadow Milk Cookieㅤ(*COOKIERUN: KINGDOM*)<br>
 ㅤ✦ㅤ[@h6xoi](https://github.com/h6xoi)ㅤis The Tempest'sㅤMikado Kasugaㅤ(*KASURICH*)<br>
 ㅤ✦ㅤ[@bastetngeb](https://github.com/bastetngeb)ㅤis The Tempest'sㅤMariahㅤ(*JOJO'S BIZZARRE ADVENTURE: STARDUST CRUSADERS*)<br>
@@ -375,13 +375,18 @@ CHARACTER NOMINATIONS START HERE
 ㅤ✦ㅤ[@LAWRlE](https://github.com/LAWRlE)ㅤis The Tempest'sㅤLawrieㅤ(*BRAWL STARS*)<br>
 ㅤ✦ㅤ[@kiwiconiccc](https://github.com/kiwiconiccc)ㅤis The Tempest'sㅤKusuo Saikiㅤ(*THE DISASTROUS LIFE OF SAIKI K.*)<br>
 ㅤ✦ㅤ[@DreamsAndRJX](https://github.com/DreamsAndRJX)ㅤis The Tempest'sㅤAdam Smasherㅤ(*CYBERPUNK*)<br>
-ㅤ✦ㅤ[@ArmaAngelus](https://github.com/ArmaAngelus)ㅤis The Tempest'sㅤPete Wentzㅤ(*FALL OUT BOY, BAND*)<br>
+ㅤ✦ㅤ[@armaangeIus](https://github.com/armaangeIus)ㅤis The Tempest'sㅤPete Wentzㅤ(*FALL OUT BOY, BAND*)<br>
 ㅤ✦ㅤ[@kaangeI](https://github.com/kaangeI)ㅤis The Tempest'sㅤAme-Chan/K-Angelㅤ(*NEEDY STREAMER OVERLOAD*)<br>
 ㅤ✦ㅤ[@monstarszzz](https://github.com/monstarszzz)ㅤis The Tempest'sㅤRick Sanchezㅤ(*RICK AND MORTY*)<br>
 ㅤ✦ㅤ[@doomspiredefense](https://github.com/doomspiredefense)ㅤis The Tempest'sㅤDessaㅤ(*DANDY'S WORLD*)<br>
 ㅤ✦ㅤ[@N0VALIT3](https://github.com/N0VALIT3)ㅤis The Tempest'sㅤMitsiㅤ(*ANIMATOR VS. ANIMATION*)<br>
 ㅤ✦ㅤ[@SouHeroiDoMar](https://github.com/SouHeroiDoMar)ㅤis The Tempest'sㅤPortugalㅤ(*COUNTRYHUMANS/COUNTRYBALLS*)<br>
 ㅤ✦ㅤ[@CinnamonSwirlHaze](https://github.com/CinnamonSwirlHaze)ㅤis The Tempest'sㅤBeeㅤ(*BEE AND PUPPYCAT*)<br>
+ㅤ✦ㅤ[@witherduo](https://github.com/witherduo)ㅤis The Tempest'sㅤimpulseSVㅤ(*HERMITCRAFT*)<br>
+ㅤ✦ㅤ[@Xenophania](https://github.com/Xenophania)ㅤis The Tempest'sㅤXenophanesㅤ(*ONE OF MANY SONIC.EXE ITERATIONS*)<br>
+ㅤ✦ㅤ[@sweetprecision](https://github.com/sweetprecision)ㅤis The Tempest'sㅤBlitzkriegㅤ(*TEAM FORTRESS 2, FREAK FORTRESS 2 MOD*)<br>
+ㅤ✦ㅤ[@camrynrapidd](https://github.com/camrynrapidd)ㅤis The Tempest'sㅤKrisㅤ(*DELTARUNE*)<br>
+ㅤ✦ㅤ[@beealzebub](https://github.com/beealzebub)ㅤis The Tempest'sㅤFrank Franklyㅤ(*WELCOME HOME*)<br>
 
 <!---
 ㅤ✦ㅤ[@username](https://github.com/link)ㅤis The Tempest'sㅤCHARACTERㅤ(*SOURCE*)<br>
