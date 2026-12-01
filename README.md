@@ -9,6 +9,14 @@
     * other than that, have fun and a good rest of your whatever ;^)
 </!-->
 
+[DECEMBER: TEMPORARY ANNOUNCEMENT, WILL REMOVE AT THE END OF THE MONTH] <br>
+Merry Christmas-Month and a soon-to-be Happy New Year to you all! And a wonderful month to those who do not celebrate.<br>
+You might have noticed The Cultists and I have added a few... Jolly touches to the nomination page in the holiday spirit.<br>
+
+Until Christmas, you have the ability to [visit my personal ColorMyTree](https://colormytree.me/2026/01KBBKB6ETGJY7QKCTZFPPJ16Z) if you wish to spread a little love and appreciation alongside your Requests and Nominations.<br>
+With love,<br>
+ㅤㅤㅤㅤ⎯ NOLI<br>
+
 <!---
 [DATE: TEMPORARY ANNOUNCEMENT, WILL REMOVE IN A FEW DAYS] <br>
 announcement placeholder format, any relevant information will be posted here<br>
