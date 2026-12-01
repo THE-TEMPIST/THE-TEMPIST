@@ -9,7 +9,7 @@
     * other than that, have fun and a good rest of your whatever ;^)
 </!-->
 
-[DECEMBER: TEMPORARY ANNOUNCEMENT, WILL REMOVE AT THE END OF THE MONTH] <br>
+[DECEMBER IS HERE!] <br>
 Merry Christmas-Month and a soon-to-be Happy New Year to you all! And a wonderful month to those who do not celebrate.<br>
 You might have noticed The Cultists and I have added a few... Jolly touches to the nomination page in the holiday spirit.<br>
 
