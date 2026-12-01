@@ -18,7 +18,7 @@ signoff<br>
 </!-->
 
 <p align="center">
-<img src="https://files.catbox.moe/h20dz6.png" width="~" height="~" alt="HEADER"><br></p>
+<img src="https://files.catbox.moe/3ziu1v.png" width="~" height="~" alt="HEADER"><br></p>
 
 ㅤ<table border="0" align="left">
     <tr align="center"></tr>
@@ -76,7 +76,7 @@ $\color{#CBC8C0}{\textsf{ㅤ✦ㅤ}}$ $\color{#858074}{\textsf{Please do not cop
 ㅤ<br>
 
 <p align="center">
-<img src="https://files.catbox.moe/olxmna.png" width="~" height="~" alt="BANNER 2"><br></p>
+<img src="https://files.catbox.moe/aco4n1.png" width="~" height="~" alt="BANNER 2"><br></p>
 
 <!---
 
@@ -89,7 +89,7 @@ NOMINATIONS START HERE
 $\color{#858074}{\textsf{POPULAR PLAYERSㅤ(200+ FOLLOWERS)}}$<br>
 $\color{#CBC8C0}{\textsf{ㅤ✦ㅤ}}$ [@j777ckpot](https://github.com/j777ckpot)ㅤ[@8-baII](https://github.com/8-baII)ㅤ[@Gamblersi](https://github.com/Gamblersi)ㅤ[@seildirectory](https://github.com/seildirectory)ㅤ[@SONNELLINOENTHUSIAST](https://github.com/SONNELLINOENTHUSIAST)ㅤ[@scottishtwinengines](https://github.com/scottishtwinengines)ㅤ[@raddogs](https://github.com/raddogs)ㅤ[@AcxerSonnellino](https://github.com/AcxerSonnellino)ㅤ[@5orrows](https://github.com/5orrows)ㅤ[@Bigguykoi](https://github.com/Bigguykoi)ㅤ[@Worm-Farmer](https://github.com/Worm-Farmer)ㅤ[@weepinglilies](https://github.com/weepinglilies)ㅤ[@Chemicalshot](https://github.com/Chemicalshot)ㅤ[@burningsins](https://github.com/burningsins)ㅤ[@qnakin](https://github.com/qnakin)ㅤ[@star-employee](https://github.com/star-employee)ㅤ[@kniferrific](https://github.com/kniferrific)ㅤ[@newestalbum](https://github.com/newestalbum)ㅤ[@pupmikaw](https://github.com/pupmikaw)ㅤ[@pupkang](https://github.com/pupkang)ㅤ[@50Ocigarettes](https://github.com/50Ocigarettes)ㅤ[@viimsey](https://github.com/viimsey)ㅤ[@chick-habit](https://github.com/chick-habit)ㅤ[@kyutbie](https://github.com/kyutbie)ㅤ[@l0rdoftheflies](https://github.com/l0rdoftheflies)ㅤ[@nocturnuII](https://github.com/nocturnuII)ㅤ[@chipwhisp](https://github.com/chipwhisp)ㅤ[@nashiranova](https://github.com/nashiranova)ㅤ[@witherduo](https://github.com/witherduo)<br>
 <p align="right">
-<img src="https://files.catbox.moe/cm0gzq.png" width="450" height="~" align="right" alt="NOLI"><br>
+<img src="https://files.catbox.moe/938ahk.gif" width="450" height="~" align="right" alt="NOLI"><br>
 </p>
 
 $\color{#858074}{\textsf{CHRONICALLY ONLINE PLAYERSㅤ(AKA. ONLINE 24/7)}}$<br>
