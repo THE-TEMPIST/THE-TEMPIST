@@ -14,7 +14,7 @@ Merry Christmas-Month and a soon-to-be Happy New Year to you all! And a wonderfu
 You might have noticed The Voids and I have added a few... Jolly touches across the Nomination page in dedication to the holiday spirit.<br>
 Until Christmas, you have the ability to [visit my personal ColorMyTree](https://colormytree.me/2026/01KBBKB6ETGJY7QKCTZFPPJ16Z) if you wish to spread a little love and appreciation alongside your Requests and Nominations.
 
-Additionally, any Character Nominations from Countryhumans, Countryballs, and Hetalia have been removed and will no longer be accepted moving forward. This is due to the harmful stereotypes and/or bad representation these medias have in regards to different cultures and countries. Any future nominations from said media will be ignored.<br>
+Additionally, any Character Nominations from Countryhumans, Countryballs, and Hetalia have been removed and will no longer be accepted moving forward. This is due to ADMIN's personal preference as well as the harmful stereotypes and/or bad representation these medias have in regards to different cultures and countries. Any future nominations from said media will be ignored.<br>
 With love,<br>
 ㅤㅤㅤㅤ⎯ NOLI<br>
 
