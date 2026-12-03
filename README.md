@@ -12,8 +12,9 @@
 [DECEMBER IS HERE!] <br>
 Merry Christmas-Month and a soon-to-be Happy New Year to you all! And a wonderful month to those who do not celebrate.<br>
 You might have noticed The Voids and I have added a few... Jolly touches across the Nomination page in dedication to the holiday spirit.<br>
+Until Christmas, you have the ability to [visit my personal ColorMyTree](https://colormytree.me/2026/01KBBKB6ETGJY7QKCTZFPPJ16Z) if you wish to spread a little love and appreciation alongside your Requests and Nominations.
 
-Until Christmas, you have the ability to [visit my personal ColorMyTree](https://colormytree.me/2026/01KBBKB6ETGJY7QKCTZFPPJ16Z) if you wish to spread a little love and appreciation alongside your Requests and Nominations.<br>
+Additionally, for my own comfort, any Character Assingments from Countryhumans, Countryballs, or Hetalia have been removed and will no longer be accepted. This is due to the harmful stereotypes and/or bad representation these medias have in regards to different cultures and countries. Any future nominations from said fandoms will be ignored.<br>
 With love,<br>
 ㅤㅤㅤㅤ⎯ NOLI<br>
 
@@ -306,7 +307,6 @@ CHARACTER NOMINATIONS START HERE
 ㅤ✦ㅤ[@sea-sick](https://github.com/sea-sick)ㅤis The Tempest'sㅤ2-Dㅤ(*GORILLAZ*)<br>
 ㅤ✦ㅤ[@RoxXDark](https://github.com/RoxXDark)ㅤis The Tempest'sㅤRossㅤ(*SPOOKY MONTH*)<br>
 ㅤ✦ㅤ[@nightsdeadbody](https://github.com/nightsdeadbody)ㅤis The Tempest'sㅤSoul Boyfriendㅤ(*FRIDAY NIGHT FUNKIN': CORRUPTION*)<br>
-ㅤ✦ㅤ[@ruscanada](https://github.com/ruscanada)ㅤis The Tempest'sㅤCanadaㅤ(*HETALIA*)<br>
 ㅤ✦ㅤ[@sirencore](https://github.com/sirencore)ㅤis The Tempest'sㅤOneㅤ(*BATTLE FOR DREAM ISLAND*)<br>
 ㅤ✦ㅤ[@elli0tthec00ll](https://github.com/elli0tthec00ll)ㅤis The Tempest'sㅤScytheㅤ(*PHIGHTING!*)<br>
 ㅤ✦ㅤ[@roadbumps](https://github.com/roadbumps)ㅤis The Tempest'sㅤMatcha Cookieㅤ(*COOKIERUN*)<br>
@@ -388,7 +388,6 @@ CHARACTER NOMINATIONS START HERE
 ㅤ✦ㅤ[@monstarszzz](https://github.com/monstarszzz)ㅤis The Tempest'sㅤRick Sanchezㅤ(*RICK AND MORTY*)<br>
 ㅤ✦ㅤ[@doomspiredefense](https://github.com/doomspiredefense)ㅤis The Tempest'sㅤDessaㅤ(*DANDY'S WORLD*)<br>
 ㅤ✦ㅤ[@N0VALIT3](https://github.com/N0VALIT3)ㅤis The Tempest'sㅤMitsiㅤ(*ANIMATOR VS. ANIMATION*)<br>
-ㅤ✦ㅤ[@SouHeroiDoMar](https://github.com/SouHeroiDoMar)ㅤis The Tempest'sㅤPortugalㅤ(*COUNTRYHUMANS/COUNTRYBALLS*)<br>
 ㅤ✦ㅤ[@CinnamonSwirlHaze](https://github.com/CinnamonSwirlHaze)ㅤis The Tempest'sㅤBeeㅤ(*BEE AND PUPPYCAT*)<br>
 ㅤ✦ㅤ[@witherduo](https://github.com/witherduo)ㅤis The Tempest'sㅤimpulseSVㅤ(*HERMITCRAFT*)<br>
 ㅤ✦ㅤ[@Xenophania](https://github.com/Xenophania)ㅤis The Tempest'sㅤXenophanesㅤ(*ONE OF MANY SONIC.EXE ITERATIONS*)<br>
