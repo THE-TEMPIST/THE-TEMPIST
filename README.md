@@ -120,7 +120,7 @@ CHARACTER NOMINATIONS START HERE
 <img src="https://files.catbox.moe/79fwku.png" width="~" height="50" alt="CHARACTERS OF THE TEMPEST"><br>
 ㅤ✦ㅤ[@UNLEASH-NOLI](https://github.com/UNLEASH-NOLI)ㅤis The Tempest'sㅤNoliㅤ(*ROBLOX, ANY/ALL ITERATIONS*)<br>
 ㅤ✦ㅤ[@GET-H4XX3D](https://github.com/GET-H4XX3D)ㅤis The Tempest'sㅤ007n7ㅤ(*ROBLOX, ANY/ALL ITERATIONS*)<br>
-ㅤ✦ㅤ[@RUST-010](https://github.com/RUST-010)ㅤis The Tempest'sㅤElliotㅤ(*WORK AT A PIZZA PLACE/FORSAKEN*)<br>
+ㅤ✦ㅤ[@elliotbuilder](https://github.com/elliotbuilder)ㅤis The Tempest'sㅤElliotㅤ(*WORK AT A PIZZA PLACE/FORSAKEN*)<br>
 ㅤ✦ㅤ[@hollow-inkwell](https://github.com/hollow-inkwell)ㅤis The Tempest'sㅤInk Sansㅤ(*[BLANK]TALE, UNDERTALE AU*)<br>
 ㅤ✦ㅤ[@goduprising](https://github.com/goduprising)ㅤis The Tempest'sㅤiTrappedㅤ(*ROBLOX, ANY/ALL ITERATIONS*)<br>
 ㅤ✦ㅤ[@call-the-d0ctor](https://github.com/call-the-d0ctor)ㅤis The Tempest'sㅤVenomshankㅤ(*PHIGHTING!*)<br>
@@ -399,6 +399,12 @@ CHARACTER NOMINATIONS START HERE
 ㅤ✦ㅤ[@BR0FLOVSKI](https://github.com/BR0FLOVSKI)ㅤis The Tempest'sㅤEvil Mortyㅤ(*RICK AND MORTY*)<br>
 ㅤ✦ㅤ[@chromisawakening](https://github.com/chromisawakening)ㅤis The Tempest'sㅤChromㅤ(*FIRE EMBLEN*)<br>
 ㅤ✦ㅤ[@M4rkus101](https://github.com/M4rkus101)ㅤis The Tempest'sㅤRochas313ㅤ(*ROCHAS313, ROBLOX ARG*)<br>
+ㅤ✦ㅤ[@cowboymountain](https://github.com/cowboymountain)ㅤis The Tempest'sㅤBenny Lafitteㅤ(*SUPERNATURAL*)<br>
+ㅤ✦ㅤ[@chIoroform](https://github.com/chIoroform)ㅤis The Tempest'sㅤStephen Strange/Doctor Strangeㅤ(*MARVEL*)<br>
+ㅤ✦ㅤ[@TerminalCapri](https://github.com/TerminalCapri)ㅤis The Tempest'sㅤGamzee Makaraㅤ(*HOMESTUCK*)<br>
+ㅤ✦ㅤ[@bxlletsandbats](https://github.com/bxlletsandbats)ㅤis The Tempest'sㅤGerard Wayㅤ(*MY CHEMICAL ROMANCE, BAND*)<br>
+ㅤ✦ㅤ[@princezammies](https://github.com/princezammies)ㅤis The Tempest'sㅤRed-Haired Shanksㅤ(*ONE PIECE*)<br>
+ㅤ✦ㅤ[@s6toru](https://github.com/s6toru)ㅤis The Tempest'sㅤSatoru Gojiㅤ(*JUJUTSU KAISEN*)<br>
 
 <!---
 ㅤ✦ㅤ[@username](https://github.com/link)ㅤis The Tempest'sㅤCHARACTERㅤ(*SOURCE*)<br>
