@@ -405,6 +405,10 @@ CHARACTER NOMINATIONS START HERE
 ㅤ✦ㅤ[@bxlletsandbats](https://github.com/bxlletsandbats)ㅤis The Tempest'sㅤGerard Wayㅤ(*MY CHEMICAL ROMANCE, BAND*)<br>
 ㅤ✦ㅤ[@princezammies](https://github.com/princezammies)ㅤis The Tempest'sㅤRed-Haired Shanksㅤ(*ONE PIECE*)<br>
 ㅤ✦ㅤ[@s6toru](https://github.com/s6toru)ㅤis The Tempest'sㅤSatoru Gojiㅤ(*JUJUTSU KAISEN*)<br>
+ㅤ✦ㅤ[@sa9arata](https://github.com/sa9arata)ㅤis The Tempest'sㅤSaparataㅤ(*MINECRAFT YOUTUBER*)<br>
+ㅤ✦ㅤ[@ruskaromas](https://github.com/ruskaromas)ㅤis The Tempest'sㅤPatrick Janeㅤ(*THE MENTALIST*)<br>
+ㅤ✦ㅤ[@altruistdeviil](https://github.com/altruistdeviil)ㅤis The Tempest'sㅤMisaki Katsuoㅤ(*KILLER CHAT!*)<br>
+ㅤ✦ㅤ[@fourthdoctor](https://github.com/fourthdoctor)ㅤis The Tempest'sㅤThe Doctorㅤ(*DOCTOR WHO*)<br>
 
 <!---
 ㅤ✦ㅤ[@username](https://github.com/link)ㅤis The Tempest'sㅤCHARACTERㅤ(*SOURCE*)<br>
