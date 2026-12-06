@@ -102,7 +102,7 @@ $\color{#CBC8C0}{\textsf{ㅤ✦ㅤ}}$ [@j777ckpot](https://github.com/j777ckpot)
 </p>
 
 $\color{#858074}{\textsf{CHRONICALLY ONLINE PLAYERSㅤ(AKA. ONLINE 24/7)}}$<br>
-$\color{#CBC8C0}{\textsf{ㅤ✦ㅤ}}$ [@j777ckpot](https://github.com/j777ckpot)ㅤ[@TARGET-SOUL](https://github.com/TARGET-SOUL)ㅤ[@ringodemon](https://github.com/ringodemon)ㅤ[@cookiecatsoyummy](https://github.com/cookiecatsoyummy)ㅤ[@NostalgicSplatterlingSys](https://github.com/NostalgicSplatterlingSys)ㅤ[@nocturnuII](https://github.com/nocturnuII)ㅤ[@cyb3rzparadise](https://github.com/cyb3rzparadise)ㅤ[@h6xoi](https://github.com/h6xoi)ㅤ[@crazyblcx](https://github.com/crazyblcx)ㅤ[@77crescentmoon](https://github.com/77crescentmoon)ㅤ[@BetrayedNotes](https://github.com/BetrayedNotes)ㅤ[@weepinglilies](https://github.com/weepinglilies)ㅤ[@star-employee](https://github.com/star-employee)ㅤ[@sirencore](https://github.com/sirencore)ㅤ[@50Ocigarettes](https://github.com/50Ocigarettes)ㅤ[@casinosdebt](https://github.com/casinosdebt)ㅤ[@KayleighJudas](https://github.com/KayleighJudas)<br>
+$\color{#CBC8C0}{\textsf{ㅤ✦ㅤ}}$ [@j777ckpot](https://github.com/j777ckpot)ㅤ[@TARGET-SOUL](https://github.com/TARGET-SOUL)ㅤ[@ringodemon](https://github.com/ringodemon)ㅤ[@cookiecatsoyummy](https://github.com/cookiecatsoyummy)ㅤ[@NostalgicSplatterlingSys](https://github.com/NostalgicSplatterlingSys)ㅤ[@nocturnuII](https://github.com/nocturnuII)ㅤ[@cyb3rzparadise](https://github.com/cyb3rzparadise)ㅤ[@h6xoi](https://github.com/h6xoi)ㅤ[@crazyblcx](https://github.com/crazyblcx)ㅤ[@77crescentmoon](https://github.com/77crescentmoon)ㅤ[@BetrayedNotes](https://github.com/BetrayedNotes)ㅤ[@weepinglilies](https://github.com/weepinglilies)ㅤ[@star-employee](https://github.com/star-employee)ㅤ[@sweetdovey](https://github.com/sweetdovey)ㅤ[@50Ocigarettes](https://github.com/50Ocigarettes)ㅤ[@casinosdebt](https://github.com/casinosdebt)ㅤ[@KayleighJudas](https://github.com/KayleighJudas)<br>
 
 ㅤ<br>
 
@@ -307,7 +307,7 @@ CHARACTER NOMINATIONS START HERE
 ㅤ✦ㅤ[@sea-sick](https://github.com/sea-sick)ㅤis The Tempest'sㅤ2-Dㅤ(*GORILLAZ*)<br>
 ㅤ✦ㅤ[@RoxXDark](https://github.com/RoxXDark)ㅤis The Tempest'sㅤRossㅤ(*SPOOKY MONTH*)<br>
 ㅤ✦ㅤ[@nightsdeadbody](https://github.com/nightsdeadbody)ㅤis The Tempest'sㅤSoul Boyfriendㅤ(*FRIDAY NIGHT FUNKIN': CORRUPTION*)<br>
-ㅤ✦ㅤ[@sirencore](https://github.com/sirencore)ㅤis The Tempest'sㅤOneㅤ(*BATTLE FOR DREAM ISLAND*)<br>
+ㅤ✦ㅤ[@sweetdovey](https://github.com/sweetdovey)ㅤis The Tempest'sㅤOneㅤ(*BATTLE FOR DREAM ISLAND*)<br>
 ㅤ✦ㅤ[@elli0tthec00ll](https://github.com/elli0tthec00ll)ㅤis The Tempest'sㅤScytheㅤ(*PHIGHTING!*)<br>
 ㅤ✦ㅤ[@roadbumps](https://github.com/roadbumps)ㅤis The Tempest'sㅤMatcha Cookieㅤ(*COOKIERUN*)<br>
 ㅤ✦ㅤ[@antoneIIi](https://github.com/antoneIIi)ㅤis The Tempest'sㅤAndrea Kimi Antonelliㅤ(*FORMULA ONE*)<br>
@@ -409,6 +409,10 @@ CHARACTER NOMINATIONS START HERE
 ㅤ✦ㅤ[@ruskaromas](https://github.com/ruskaromas)ㅤis The Tempest'sㅤPatrick Janeㅤ(*THE MENTALIST*)<br>
 ㅤ✦ㅤ[@altruistdeviil](https://github.com/altruistdeviil)ㅤis The Tempest'sㅤMisaki Katsuoㅤ(*KILLER CHAT!*)<br>
 ㅤ✦ㅤ[@fourthdoctor](https://github.com/fourthdoctor)ㅤis The Tempest'sㅤThe Doctorㅤ(*DOCTOR WHO*)<br>
+ㅤ✦ㅤ[@TimothyMcNaughton](https://github.com/TimothyMcNaughton)ㅤis The Tempest'sㅤTimmy McNaughtonㅤ(*KEVIN SPENCER*)<br>
+ㅤ✦ㅤ[@hauntwick](https://github.com/hauntwick)ㅤis The Tempest'sㅤSoulvesterㅤ(*DANDY'S WORLD*)<br>
+ㅤ✦ㅤ[@mrfluix](https://github.com/mrfluix)ㅤis The Tempest'sㅤOskar Rexㅤ(*MEADOWGLOOM MANOR, MINECRAFT ROLEPLAY*)<br>
+ㅤ✦ㅤ[@moe-est](https://github.com/moe-est)ㅤis The Tempest'sㅤGourdyㅤ(*DANDY'S WORLD*)<br>
 
 <!---
 ㅤ✦ㅤ[@username](https://github.com/link)ㅤis The Tempest'sㅤCHARACTERㅤ(*SOURCE*)<br>
