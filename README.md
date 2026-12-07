@@ -119,7 +119,7 @@ CHARACTER NOMINATIONS START HERE
 
 <img src="https://files.catbox.moe/79fwku.png" width="~" height="50" alt="CHARACTERS OF THE TEMPEST"><br>
 ㅤ✦ㅤ[@UNLEASH-NOLI](https://github.com/UNLEASH-NOLI)ㅤis The Tempest'sㅤNoliㅤ(*ROBLOX, ANY/ALL ITERATIONS*)<br>
-ㅤ✦ㅤ[@GET-H4XX3D](https://github.com/GET-H4XX3D)ㅤis The Tempest'sㅤ007n7ㅤ(*ROBLOX, ANY/ALL ITERATIONS*)<br>
+ㅤ✦ㅤ[@GET-HAXX3D](https://github.com/GET-HAXX3D)ㅤis The Tempest'sㅤ007n7ㅤ(*ROBLOX, ANY/ALL ITERATIONS*)<br>
 ㅤ✦ㅤ[@elliotbuilder](https://github.com/elliotbuilder)ㅤis The Tempest'sㅤElliotㅤ(*WORK AT A PIZZA PLACE/FORSAKEN*)<br>
 ㅤ✦ㅤ[@hollow-inkwell](https://github.com/hollow-inkwell)ㅤis The Tempest'sㅤInk Sansㅤ(*[BLANK]TALE, UNDERTALE AU*)<br>
 ㅤ✦ㅤ[@goduprising](https://github.com/goduprising)ㅤis The Tempest'sㅤiTrappedㅤ(*ROBLOX, ANY/ALL ITERATIONS*)<br>
