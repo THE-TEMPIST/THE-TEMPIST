@@ -12,12 +12,15 @@
 [DECEMBER IS HERE!]<br>
 Merry Christmas-Month and a soon-to-be Happy New Year to you all! And a wonderful time to those who do not celebrate.<br>
 You might have noticed The Voids and I have added a few... Jolly touches across the Nomination page in dedication to the holiday spirit.<br>
+Until December 24th, you have the ability to [visit ADMIN's personal ColorMyTree and spread some cheer](https://colormytree.me/2026/01KBBKB6ETGJY7QKCTZFPPJ16Z)!
 
-[UPDATE LOG]<br>
+<div align="left">
+<details>
+<summary>[UPDATE LOG]</summary>
 ✦ㅤTemporary Jolly Layout :^)<br>
-✦ㅤUntil Christmas, you have the ability to [visit ADMIN's personal ColorMyTree](https://colormytree.me/2026/01KBBKB6ETGJY7QKCTZFPPJ16Z) and spread some cheer.<br>
-✦ㅤAny Character Nominations from Countryhumans, Countryballs, and Hetalia have been removed and will no longer be accepted moving forward.<br>
+✦ㅤCharacter Nominations from Countryhumans/Balls and Hetalia have been removed and will no longer be accepted moving forward.<br>
 ✦ㅤUpdated Rules regarding Character Nominations for better clarity, including a new rule regarding re-claiming Character Nominations from invalid/deleted accounts.<br>
+</div>
 
 With love,<br>
 ㅤㅤㅤㅤ⎯ NOLI<br>
