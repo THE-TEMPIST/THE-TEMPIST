@@ -71,7 +71,9 @@ GUIDELINES
 ㅤ<br>
 <img src="https://files.catbox.moe/t47s5g.png" width="~" height="50" alt="GUIDELINES"><br>
 $\color{#CBC8C0}{\textsf{ㅤ✦ㅤ}}$ $\color{#858074}{\textsf{Updates generally occur within one to three days of receiving a Nomination (although this may vary depending on ADMIN's availability).}}$<br>
-$\color{#CBC8C0}{\textsf{ㅤ✦ㅤ}}$ $\color{#858074}{\textsf{All character Nominations operate under the rule of "first come, first serve".}}$<br>
+$\color{#CBC8C0}{\textsf{ㅤ✦ㅤ}}$ $\color{#858074}{\textsf{All Character Nominations operate under the rule of "first come, first serve".}}$<br>
+$\color{#CBC8C0}{\textsf{ㅤ✦ㅤ}}$ $\color{#858074}{\textsf{If a Character Nomination is a dead link (the account has been deleted or renamed and not updated),}}$<br>
+ㅤㅤㅤ $\color{#858074}{\textsf{said Nomination is up for grabs again - just inform ADMIN that the previous Nominee's account is invalid!}}$<br>
 $\color{#CBC8C0}{\textsf{ㅤ✦ㅤ}}$ $\color{#858074}{\textsf{Stay civil, don't cry if a character you wanted has already been claimed.}}$<br>
 $\color{#CBC8C0}{\textsf{ㅤ✦ㅤ}}$ $\color{#858074}{\textsf{Don't spam the same Nominations (you may nominate multiple accounts).}}$<br>
 $\color{#CBC8C0}{\textsf{ㅤ✦ㅤ}}$ $\color{#858074}{\textsf{Users can be nominated for multiple categories, with the exception of characters; You may only nominate one character per account.}}$<br>
