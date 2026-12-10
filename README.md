@@ -9,11 +9,11 @@
     * other than that, have fun and a good rest of your whatever ;^)
 </!-->
 
-[DECEMBER IS HERE!] <br>
+[DECEMBER IS HERE!]<br>
 Merry Christmas-Month and a soon-to-be Happy New Year to you all! And a wonderful time to those who do not celebrate.<br>
 You might have noticed The Voids and I have added a few... Jolly touches across the Nomination page in dedication to the holiday spirit.<br>
 
-[UPDATES]
+[UPDATES]<br>
 ✦ㅤUntil Christmas, you have the ability to [visit my personal ColorMyTree](https://colormytree.me/2026/01KBBKB6ETGJY7QKCTZFPPJ16Z) if you wish to spread a little love and appreciation alongside your Requests and Nominations.<br>
 ✦ㅤAny Character Nominations from Countryhumans, Countryballs, and Hetalia have been removed and will no longer be accepted moving forward.<br>
 ✦ㅤUpdated Rules regarding Character Nominations for better clarity, including a new rule regarding re-claiming character nominations from invalid/deleted accounts.<br>
