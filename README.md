@@ -53,7 +53,7 @@ INTRODUCTION
 $\color{#CBC8C0}{\textsf{PonyTown Nomination Accounts}}$ $\color{#858074}{\textsf{.}}$<br>
 
 ㅤ $\color{#858074}{\textsf{It was created with the purpose of having fun and to appreciate fellow players.}}$<br>
-ㅤ $\color{#858074}{\textsf{The character-theming is solely for my (ADMIN's) own enjoyment; Noli is I and I am Him.}}$<br>
+ㅤ $\color{#858074}{\textsf{The character theming is solely for my (ADMIN's) own enjoyment; Noli is I and I am Him.}}$<br>
 
 ㅤ $\color{#858074}{\textsf{Refer to the buttons on the left-hand side to}}$
 $\color{#CBC8C0}{\textsf{NOMINATE}}$
@@ -72,7 +72,7 @@ GUIDELINES
 <img src="https://files.catbox.moe/t47s5g.png" width="~" height="50" alt="GUIDELINES"><br>
 $\color{#CBC8C0}{\textsf{ㅤ✦ㅤ}}$ $\color{#858074}{\textsf{Updates generally occur within one to three days of receiving a Nomination (although this may vary depending on ADMIN's availability).}}$<br>
 $\color{#CBC8C0}{\textsf{ㅤ✦ㅤ}}$ $\color{#858074}{\textsf{All Character Nominations operate under the rule of "first come, first serve".}}$<br>
-$\color{#CBC8C0}{\textsf{ㅤ✦ㅤ}}$ $\color{#858074}{\textsf{If a Character Nomination is a dead link (the account has been deleted or renamed and not updated),}}$<br>
+$\color{#CBC8C0}{\textsf{ㅤ✦ㅤ}}$ $\color{#858074}{\textsf{If a Character Nomination is a dead link (the nominated account has been deleted or renamed without requesting a user change),}}$<br>
 ㅤㅤㅤ $\color{#858074}{\textsf{said Nomination is up for grabs again - just inform ADMIN that the previous Nominee's account is invalid within your request!}}$<br>
 $\color{#CBC8C0}{\textsf{ㅤ✦ㅤ}}$ $\color{#858074}{\textsf{Stay civil, don't cry if a character you wanted has already been claimed.}}$<br>
 $\color{#CBC8C0}{\textsf{ㅤ✦ㅤ}}$ $\color{#858074}{\textsf{Don't spam the same Nominations (you may nominate multiple accounts).}}$<br>
