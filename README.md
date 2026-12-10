@@ -108,7 +108,7 @@ $\color{#CBC8C0}{\textsf{ㅤ✦ㅤ}}$ [@j777ckpot](https://github.com/j777ckpot)
 ㅤ<br>
 
 $\color{#858074}{\textsf{PRETTIEST GITHUBS}}$<br>
-$\color{#CBC8C0}{\textsf{ㅤ✦ㅤ}}$ [@l0veis4ika](https://github.com/l0veis4ika)ㅤ[@sea-sick](https://github.com/sea-sick)ㅤ[@RottenPlate](https://github.com/RottenPlate)ㅤ[@itrap-2245](https://github.com/itrap-2245)ㅤ[@5metersapart](https://github.com/5metersapart)ㅤ[@weepinglilies](https://github.com/weepinglilies)ㅤ[@pastelcloudyy](https://github.com/pastellcloudyy)ㅤ[@kniferrific](https://github.com/kniferrific)ㅤ[@buncest](https://github.com/buncest)<br>
+$\color{#CBC8C0}{\textsf{ㅤ✦ㅤ}}$ [@l0veis4ika](https://github.com/l0veis4ika)ㅤ[@sea-sick](https://github.com/sea-sick)ㅤ[@RottenPlate](https://github.com/RottenPlate)ㅤ[@itrap-2245](https://github.com/itrap-2245)ㅤ[@5metersapart](https://github.com/5metersapart)ㅤ[@weepinglilies](https://github.com/weepinglilies)ㅤ[@pastelcloudyy](https://github.com/pastellcloudyy)ㅤ[@kniferrific](https://github.com/kniferrific)ㅤ[@buncest](https://github.com/buncest)ㅤ[@vladzej](https://github.com/vladzej)<br>
 
 ㅤ<br>
 
@@ -417,6 +417,9 @@ CHARACTER NOMINATIONS START HERE
 ㅤ✦ㅤ[@Xingqiukisser](https://github.com/Xingqiukisser)ㅤis The Tempest'sㅤXingqiuㅤ(*GENSHIN IMPACT*)<br>
 ㅤ✦ㅤ[@giszwmeeps](https://github.com/giszwmeeps)ㅤis The Tempest'sㅤYeosinㅤ(*ORIGINAL CHARACTER*)<br>
 ㅤ✦ㅤ[@B1TTER-PUPP3T](https://github.com/B1TTER-PUPP3T)ㅤis The Tempest'sㅤManjiro "Mikey" Sanoㅤ(*TOKYO REVENGERS*)<br>
+ㅤ✦ㅤ[@forgedshadows](https://github.com/forgedshadows)ㅤis The Tempest'sㅤRumiaㅤ(*TOUHOU*)<br>
+ㅤ✦ㅤ[@vladzej](https://github.com/vladzej)ㅤis The Tempest'sㅤVladimir Makarovㅤ(*CALL OF DUTY*)<br>
+ㅤ✦ㅤ[@ivokltz](https://github.com/ivokltz)ㅤis The Tempest'sㅤTom Kaulitzㅤ(*TOKIO HOTEL, BAND*)<br>
 
 <!---
 ㅤ✦ㅤ[@username](https://github.com/link)ㅤis The Tempest'sㅤCHARACTERㅤ(*SOURCE*)<br>
