@@ -178,7 +178,7 @@ CHARACTER NOMINATIONS START HERE
 ㅤ✦ㅤ[@42-MILES](https://github.com/42-MILES)ㅤis The Tempest'sㅤMiles Morales-42ㅤ(*SPIDERMAN: ACROSS THE SPIDERVERSE, MARVEL*)<br>
 ㅤ✦ㅤ[@out-llaw](https://github.com/out-llaw)ㅤis The Tempest'sㅤJaden Yukiㅤ(*YU-GI-OH! GX*)<br>
 ㅤ✦ㅤ[@SIGN-MY-STRAW-TWIN](https://github.com/SIGN-MY-STRAW-TWIN)ㅤis The Tempest'sㅤThe Night Ripperㅤ(*PUPPET COMBO*)<br>
-ㅤ✦ㅤ[@biteofme](https://github.com/biteofme)ㅤis The Tempest'sㅤVox/Vincent Whitmanㅤ(*HAZBIN HOTEL*)<br>
+ㅤ✦ㅤ[@aprettywreck](https://github.com/aprettywreck)ㅤis The Tempest'sㅤSonic the Hedgehogㅤ(*SONIC*)<br>
 ㅤ✦ㅤ[@datingdetergent](https://github.com/datingdetergent)ㅤis The Tempest'sㅤTydus Andromacheㅤ(*DATE EVERYTHING*)<br>
 ㅤ✦ㅤ[@Chemicalshot](https://github.com/Chemicalshot)ㅤis The Tempest'sㅤMindManLol954ㅤ(*WONDERLAND.JAR*)<br>
 ㅤ✦ㅤ[@Heart0fGold](https://github.com/Heart0fGold)ㅤis The Tempest'sㅤKarlㅤ(*GUTS AND BLACKPOWDER*)<br>
