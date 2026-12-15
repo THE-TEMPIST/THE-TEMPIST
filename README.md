@@ -436,6 +436,7 @@ CHARACTER NOMINATIONS START HERE
 ㅤ✦ㅤ[@Gajushi-TsM](https://github.com/Gajushi-TsM)ㅤis The Tempest'sㅤTrafalgar D. Water Lawㅤ(*ONE PIECE*)<br>
 ㅤ✦ㅤ[@fallenssoul](https://github.com/fallenssoul)ㅤis The Tempest'sㅤCharaㅤ(*UNDERTALE*)<br>
 ㅤ✦ㅤ[@cwtepup](https://github.com/cwtepup)ㅤis The Tempest'sㅤRuined Beauty Mikuㅤ(*VOCALOID*)<br>
+ㅤ✦ㅤ[@spangledman](https://github.com/spangledman)ㅤis The Tempest'sㅤSteven Rogers/Captain Americaㅤ(*MARVEL*)<br>
 
 <!---
 ㅤ✦ㅤ[@username](https://github.com/link)ㅤis The Tempest'sㅤCHARACTERㅤ(*SOURCE*)<br>
