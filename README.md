@@ -106,7 +106,7 @@ NOMINATIONS START HERE
 <img src="https://files.catbox.moe/bgl7xy.png" width="~" height="50" alt="NO[LI]MINATIONS"><br>
 
 $\color{#858074}{\textsf{POPULAR PLAYERSㅤ(200+ FOLLOWERS)}}$<br>
-$\color{#CBC8C0}{\textsf{ㅤ✦ㅤ}}$ [@j777ckpot](https://github.com/j777ckpot)ㅤ[@8-baII](https://github.com/8-baII)ㅤ[@Gamblersi](https://github.com/Gamblersi)ㅤ[@seildirectory](https://github.com/seildirectory)ㅤ[@SONNELLINOENTHUSIAST](https://github.com/SONNELLINOENTHUSIAST)ㅤ[@scottishtwinengines](https://github.com/scottishtwinengines)ㅤ[@raddogs](https://github.com/raddogs)ㅤ[@AcxerSonnellino](https://github.com/AcxerSonnellino)ㅤ[@5orrows](https://github.com/5orrows)ㅤ[@Bigguykoi](https://github.com/Bigguykoi)ㅤ[@Worm-Farmer](https://github.com/Worm-Farmer)ㅤ[@weepinglilies](https://github.com/weepinglilies)ㅤ[@Chemicalshot](https://github.com/Chemicalshot)ㅤ[@burningsins](https://github.com/burningsins)ㅤ[@qnakin](https://github.com/qnakin)ㅤ[@star-employee](https://github.com/star-employee)ㅤ[@DYNAMIC-OPERATIVE-MOTHERBOARD](https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD)ㅤ[@newestalbum](https://github.com/newestalbum)ㅤ[@pupmikaw](https://github.com/pupmikaw)ㅤ[@pupkang](https://github.com/pupkang)ㅤ[@50Ocigarettes](https://github.com/50Ocigarettes)ㅤ[@viimsey](https://github.com/viimsey)ㅤ[@chick-habit](https://github.com/chick-habit)ㅤ[@kyutbie](https://github.com/kyutbie)ㅤ[@cwtepup](https://github.com/cwtepup)ㅤ[@nocturnuII](https://github.com/nocturnuII)ㅤ[@chipwhisp](https://github.com/chipwhisp)ㅤ[@nashiranova](https://github.com/nashiranova)ㅤ[@witherduo](https://github.com/witherduo)ㅤ[@strin-g](https://github.com/strin-g)ㅤ[@Xingqiukisser](https://github.com/Xingqiukisser)ㅤ[@B1TTER-PUPP3T](https://github.com/B1TTER-PUPP3T)ㅤ[@aftercigarettes](https://github.com/aftercigarettes)ㅤ[@kazutorawr](https://github.com/kazutorawr)<br>
+$\color{#CBC8C0}{\textsf{ㅤ✦ㅤ}}$ [@j777ckpot](https://github.com/j777ckpot)ㅤ[@8-baII](https://github.com/8-baII)ㅤ[@Gamblersi](https://github.com/Gamblersi)ㅤ[@seildirectory](https://github.com/seildirectory)ㅤ[@SONNELLINOENTHUSIAST](https://github.com/SONNELLINOENTHUSIAST)ㅤ[@scottishtwinengines](https://github.com/scottishtwinengines)ㅤ[@raddogs](https://github.com/raddogs)ㅤ[@AcxerSonnellino](https://github.com/AcxerSonnellino)ㅤ[@5orrows](https://github.com/5orrows)ㅤ[@Bigguykoi](https://github.com/Bigguykoi)ㅤ[@Worm-Farmer](https://github.com/Worm-Farmer)ㅤ[@weepinglilies](https://github.com/weepinglilies)ㅤ[@Chemicalshot](https://github.com/Chemicalshot)ㅤ[@burningsins](https://github.com/burningsins)ㅤ[@qnakin](https://github.com/qnakin)ㅤ[@star-employee](https://github.com/star-employee)ㅤ[@DYNAMIC-OPERATIVE-MOTHERBOARD](https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD)ㅤ[@newestalbum](https://github.com/newestalbum)ㅤ[@pupmikaw](https://github.com/pupmikaw)ㅤ[@pupkang](https://github.com/pupkang)ㅤ[@50Ocigarettes](https://github.com/50Ocigarettes)ㅤ[@viimsey](https://github.com/viimsey)ㅤ[@chick-habit](https://github.com/chick-habit)ㅤ[@kyutbie](https://github.com/kyutbie)ㅤ[@cwtepup](https://github.com/cwtepup)ㅤ[@nocturnuII](https://github.com/nocturnuII)ㅤ[@chipwhisp](https://github.com/chipwhisp)ㅤ[@nashiranova](https://github.com/nashiranova)ㅤ[@witherduo](https://github.com/witherduo)ㅤ[@strin-g](https://github.com/strin-g)ㅤ[@Xingqiukisser](https://github.com/Xingqiukisser)ㅤ[@B1TTER-PUPP3T](https://github.com/B1TTER-PUPP3T)ㅤ[@aftercigarettes](https://github.com/aftercigarettes)ㅤ[@kazutorawr](https://github.com/kazutorawr)ㅤ[@fiilthydog](https://github.com/fiilthydog)ㅤ[@self-deprecation](https://github.com/self-deprecation)<br>
 <p align="right">
 <img src="https://files.catbox.moe/938ahk.gif" width="450" height="~" align="right" alt="NOLI"><br>
 </p>
@@ -150,7 +150,7 @@ CHARACTER NOMINATIONS START HERE
 ㅤ✦ㅤ[@screworangeslugs](https://github.com/screworangeslugs)ㅤis The Tempest'sㅤNewbieㅤ(*HOOPS AND YOYO*)<br>
 ㅤ✦ㅤ[@jazzymage](https://github.com/jazzymage)ㅤis The Tempest'sㅤJazzㅤ(*TRANSFORMERS*)<br>
 ㅤ✦ㅤ[@excessivedeath](https://github.com/excessivedeath)ㅤis The Tempest'sㅤBilly Loomisㅤ(*SCREAM*)<br>
-ㅤ✦ㅤ[@gurokawaii](https://github.com/gurokawaii)ㅤis The Tempest'sㅤWemmbuㅤ(*MINECRAFT YOUTUBER*)<br>
+ㅤ✦ㅤ[@gurokawaii](https://github.com/gurokawaii)ㅤis The Tempest'sㅤWemmbuㅤ(*MINECRAFT CONTENT CREATOR*)<br>
 ㅤ✦ㅤ[@theemotionalside](https://github.com/theemotionalside)ㅤis The Tempest'sㅤThe Heartㅤ(*CHONNY'S CHARMING CHAOS COMPENDIUM*)<br>
 ㅤ✦ㅤ[@HARRlNGTON](https://github.com/HARRlNGTON)ㅤis The Tempest'sㅤSteve Harringtonㅤ(*STRANGER THINGS*)<br>
 ㅤ✦ㅤ[@iwannahearyousay](https://github.com/iwannahearyousay)ㅤis The Tempest'sㅤDarnellㅤ(*PICO'S SCHOOL*)<br>
@@ -167,7 +167,7 @@ CHARACTER NOMINATIONS START HERE
 ㅤ✦ㅤ[@THE-DREAMENDING](https://github.com/THE-DREAMENDING)ㅤis The Tempest'sㅤDon Quixote/Sanchoㅤ(*LIMBUS COMPANY*)<br>
 ㅤ✦ㅤ[@WhenTheSUNdreams](https://github.com/WhenTheSUNdreams)ㅤis The Tempest'sㅤKali/Geburaㅤ(*PROJECT MOON*)<br>
 ㅤ✦ㅤ[@A-Crescent-Shadow](https://github.com/A-Crescent-Shadow)ㅤis The Tempest'sㅤStoryshift Charaㅤ(*STORYSHIFT, UNDERTALE AU*)<br>
-ㅤ✦ㅤ[@77crescentmoon](https://github.com/77crescentmoon)ㅤis The Tempest'sㅤParrotX2ㅤ(*MINECRAFT YOUTUBER*)<br>
+ㅤ✦ㅤ[@77crescentmoon](https://github.com/77crescentmoon)ㅤis The Tempest'sㅤParrotX2ㅤ(*MINECRAFT CONTENT CREATOR*)<br>
 ㅤ✦ㅤ[@KAITO-Sshion](https://github.com/KAITO-Sshion)ㅤis The Tempest'sㅤGoro Akechiㅤ(*PERSONA 5*)<br>
 ㅤ✦ㅤ[@benreyfreeman](https://github.com/benreyfreeman)ㅤis The Tempest'sㅤBenreyㅤ(*HALF LIFE VR BUT THE AI IS SELF-AWARE*)<br>
 ㅤ✦ㅤ[@sanguinesilence](https://github.com/sanguinesilence)ㅤis The Tempest'sㅤBlotㅤ(*DANDY'S WORLD*)<br>
@@ -185,7 +185,7 @@ CHARACTER NOMINATIONS START HERE
 ㅤ✦ㅤ[@Ham-milton](https://github.com/Ham-milton)ㅤis The Tempest'sㅤScared Frenchieㅤ(*GUTS AND BLACKPOWDER*)<br>
 ㅤ✦ㅤ[@denguemon](https://github.com/denguemon)ㅤis The Tempest'sㅤAkira Nishikiyamaㅤ(*YAKUZA*)<br>
 ㅤ✦ㅤ[@disorderlyfashion](https://github.com/disorderlyfashion)ㅤis The Tempest'sㅤSquirrelflightㅤ(*WARRIOR CATS*)<br>
-ㅤ✦ㅤ[@fromagechips](https://github.com/fromagechips)ㅤis The Tempest'sㅤGrafㅤ(*MINECRAFT YOUTUBER*)<br>
+ㅤ✦ㅤ[@fromagechips](https://github.com/fromagechips)ㅤis The Tempest'sㅤGrafㅤ(*MINECRAFT CONTENT CREATOR*)<br>
 ㅤ✦ㅤ[@ringodemon](https://github.com/ringodemon)ㅤis The Tempest'sㅤEdward Elricㅤ(*FULLMETAL ALCHEMIST*)<br>
 ㅤ✦ㅤ[@BetrayedNotes](https://github.com/BetrayedNotes)ㅤis The Tempest'sㅤ1x1x1x1ㅤ(*FORSAKEN*)<br>
 ㅤ✦ㅤ[@freakedoutboy](https://github.com/freakedoutboy)ㅤis The Tempest'sㅤMichelangeloㅤ(*TEENAGE MUTANT NINJA TURTLES 2012*)<br>
@@ -199,13 +199,13 @@ CHARACTER NOMINATIONS START HERE
 ㅤ✦ㅤ[@engelchi](https://github.com/engelchi)ㅤis The Tempest'sㅤNatsukiㅤ(*DOKI DOKI LITERATURE CLUB*)<br>
 ㅤ✦ㅤ[@eu-logy](https://github.com/eu-logy)ㅤis The Tempest'sㅤNarancia Ghirgaㅤ(*JOJO'S BIZZARRE ADVENTURE*)<br>
 ㅤ✦ㅤ[@zydr4t3](https://github.com/zydr4t3)ㅤis The Tempest'sㅤDan Mandelㅤ(*DAN VS.*)<br>
-ㅤ✦ㅤ[@wifiesh](https://github.com/wifiesh)ㅤis The Tempest'sㅤWifiesㅤ(*MINECRAFT YOUTUBER*)<br>
+ㅤ✦ㅤ[@wifiesh](https://github.com/wifiesh)ㅤis The Tempest'sㅤWifiesㅤ(*MINECRAFT CONTENT CREATOR*)<br>
 ㅤ✦ㅤ[@Supreme-Angel](https://github.com/Supreme-Angel)ㅤis The Tempest'sㅤArchangel Gabrielㅤ(*ULTRAKILL*)<br>
 ㅤ✦ㅤ[@MetallicaInRisottosFoot](https://github.com/MetallicaInRisottosFoot)ㅤis The Tempest'sㅤRisotto Neroㅤ(*JOJO'S BIZZARRE ADVENTURE*)<br>
 ㅤ✦ㅤ[@Aspenolia](https://github.com/Aspenolia)ㅤis The Tempest'sㅤAzurewrathㅤ(*FORSAKEN/VOIDTALES*)<br>
 ㅤ✦ㅤ[@seildirectory](https://github.com/seildirectory)ㅤis The Tempest'sㅤVeeronicaㅤ(*FORSAKEN*)<br>
-ㅤ✦ㅤ[@larpchan](https://github.com/larpchan)ㅤis The Tempest'sㅤSpokeIsHereㅤ(*MINECRAFT YOUTUBER*)<br>
-ㅤ✦ㅤ[@deadbridewalking](https://github.com/deadbridewalking)ㅤis The Tempest'sㅤJamatoPㅤ(*MINECRAFT YOUTUBER*)<br>
+ㅤ✦ㅤ[@larpchan](https://github.com/larpchan)ㅤis The Tempest'sㅤSpokeIsHereㅤ(*MINECRAFT CONTENT CREATOR*)<br>
+ㅤ✦ㅤ[@deadbridewalking](https://github.com/deadbridewalking)ㅤis The Tempest'sㅤJamatoPㅤ(*MINECRAFT CONTENT CREATOR*)<br>
 ㅤ✦ㅤ[@VALENTIN-RENEGADE](https://github.com/VALENTIN-RENEGADE)ㅤis The Tempest'sㅤGlitchtrapㅤ(*FIVE NIGHTS AT FREDDY'S VR: HELP WANTED*)<br>
 ㅤ✦ㅤ[@aztralweb](https://github.com/aztralweb)ㅤis The Tempest'sㅤRiyo Reaperㅤ(*GACHIAKUTA*)<br>
 ㅤ✦ㅤ[@cyb3rzparadise](https://github.com/cyb3rzparadise)ㅤis The Tempest'sㅤThe Roaring Knightㅤ(*DELTARUNE*)<br>
@@ -217,14 +217,14 @@ CHARACTER NOMINATIONS START HERE
 ㅤ✦ㅤ[@bastetngeb](https://github.com/bastetngeb)ㅤis The Tempest'sㅤMariahㅤ(*JOJO'S BIZZARRE ADVENTURE: STARDUST CRUSADERS*)<br>
 ㅤ✦ㅤ[@magicalprincess](https://github.com/magicalprincess)ㅤis The Tempest'sㅤPolarCubㅤ(*ROBLOX CONTENT CREATOR*)<br>
 ㅤ✦ㅤ[@craigtuckere](https://github.com/craigtuckere)ㅤis The Tempest'sㅤCraig Tuckerㅤ(*SOUTH PARK*)<br>
-ㅤ✦ㅤ[@Taxduo4ever](https://github.com/Taxduo4ever)ㅤis The Tempest'sㅤDol9hinㅤ(*MINECRAFT YOUTUBER*)<br>
+ㅤ✦ㅤ[@Taxduo4ever](https://github.com/Taxduo4ever)ㅤis The Tempest'sㅤDol9hinㅤ(*MINECRAFT CONTENT CREATOR*)<br>
 ㅤ✦ㅤ[@d0ombringer](https://github.com/d0ombringer)ㅤis The Tempest'sㅤMrDoomBringerㅤ(*ROBLOX*)<br>
 ㅤ✦ㅤ[@bakingdisaster](https://github.com/bakingdisaster)ㅤis The Tempest'sㅤSproutㅤ(*DANDY'S WORLD*)<br>
 ㅤ✦ㅤ[@keii-padzz](https://github.com/keii-padzz)ㅤis The Tempest'sㅤMePadㅤ(*INANIMATE INSANITY*)<br>
-ㅤ✦ㅤ[@REDD0ONS](https://github.com/REDD0ONS)ㅤis The Tempest'sㅤReddoonsㅤ(*MINECRAFT YOUTUBER*)<br>
+ㅤ✦ㅤ[@REDD0ONS](https://github.com/REDD0ONS)ㅤis The Tempest'sㅤReddoonsㅤ(*MINECRAFT CONTENT CREATOR*)<br>
 ㅤ✦ㅤ[@Medspace-kiss](https://github.com/Medspace-kiss)ㅤis The Tempest'sㅤMedkitㅤ(*PHIGHTING!*)<br>
 ㅤ✦ㅤ[@Blossoming-Truth](https://github.com/Blossoming-Truth)ㅤis The Tempest'sㅤMonikaㅤ(*DOKI DOKI LITERATURE CLUB*)<br>
-ㅤ✦ㅤ[@VArtfultrust](https://github.com/VArtfultrust)ㅤis The Tempest'sㅤEggchanㅤ(*MINECRAFT YOUTUBER*)<br>
+ㅤ✦ㅤ[@VArtfultrust](https://github.com/VArtfultrust)ㅤis The Tempest'sㅤEggchanㅤ(*MINECRAFT CONTENT CREATOR*)<br>
 ㅤ✦ㅤ[@OnlyYennvy](https://github.com/OnlyYennvy)ㅤis The Tempest'sㅤEvboㅤ(*PVP CIVILIZATION*)<br>
 ㅤ✦ㅤ[@T0R4X](https://github.com/T0R4X)ㅤis The Tempest'sㅤHerbert "Medic" Ludwigㅤ(*TEAM FORTRESS 2*)<br>
 ㅤ✦ㅤ[@deepaffection](https://github.com/deepaffection)ㅤis The Tempest'sㅤKyle Broflovskiㅤ(*SOUTH PARK*)<br>
@@ -234,7 +234,7 @@ CHARACTER NOMINATIONS START HERE
 ㅤ✦ㅤ[@Worm-Farmer](https://github.com/Worm-Farmer)ㅤis The Tempest'sㅤPinkㅤ(*AMONG US, RODAMRIX*)<br>
 ㅤ✦ㅤ[@byakuue](https://github.com/byakuue)ㅤis The Tempest'sㅤTsugino Haruㅤ(*ZENO*)<br>
 ㅤ✦ㅤ[@ayatosbathwater](https://github.com/ayatosbathwater)ㅤis The Tempest'sㅤKamisato Ayatoㅤ(*GENSHIN IMPACT*)<br>
-ㅤ✦ㅤ[@neiify](https://github.com/neiify)ㅤis The Tempest'sㅤDiv_yㅤ(*MINECRAFT YOUTUBER*)<br>
+ㅤ✦ㅤ[@neiify](https://github.com/neiify)ㅤis The Tempest'sㅤDiv_yㅤ(*MINECRAFT CONTENT CREATOR*)<br>
 ㅤ✦ㅤ[@twottimey](https://github.com/twottimey)ㅤis The Tempest'sㅤTwo Timeㅤ(*FORSAKEN*)<br>
 ㅤ✦ㅤ[@08clipse](https://github.com/08clipse)ㅤis The Tempest'sㅤOsamu Dazaiㅤ(*BUNGO STRAY DOGS*)<br>
 ㅤ✦ㅤ[@dandypilled](https://github.com/dandypilled)ㅤis The Tempest'sㅤDandyㅤ(*DANDY'S WORLD*)<br>
@@ -271,17 +271,17 @@ CHARACTER NOMINATIONS START HERE
 ㅤ✦ㅤ[@itrap-2245](https://github.com/itrap-2245)ㅤis The Tempest'sㅤFurinaㅤ(*GENSHIN IMPACT*)<br>
 ㅤ✦ㅤ[@akpdox](https://github.com/akpdox)ㅤis The Tempest'sㅤLeon S. Kennedyㅤ(*RESIDENT EVIL*)<br>
 ㅤ✦ㅤ[@D3V0TION](https://github.com/D3V0TION)ㅤis The Tempest'sㅤIvanㅤ(*BAD THINGS*)<br>
-ㅤ✦ㅤ[@astrobarrage](https://github.com/astrobarrage)ㅤis The Tempest'sㅤFluixonㅤ(*MINECRAFT YOUTUBER*)<br>
+ㅤ✦ㅤ[@astrobarrage](https://github.com/astrobarrage)ㅤis The Tempest'sㅤFluixonㅤ(*MINECRAFT CONTENT CREATOR*)<br>
 ㅤ✦ㅤ[@V0RTlGERN](https://github.com/V0RTlGERN)ㅤis The Tempest'sㅤOberon Vortigernㅤ(*FATE/GRAND ORDER*)<br>
 ㅤ✦ㅤ[@lonesomestreet](https://github.com/lonesomestreet)ㅤis The Tempest'sㅤGraham Coxonㅤ(*BLUR, BAND*)<br>
 ㅤ✦ㅤ[@starfollower](https://github.com/starfollower)ㅤis The Tempest'sㅤRocketㅤ(*PHIGHTING!*)<br>
 ㅤ✦ㅤ[@2099s](https://github.com/2099s)ㅤis The Tempest'sㅤMiguel O'Haraㅤ(*SPIDERMAN: ACROSS THE SPIDERVERSE, MARVEL*)<br>
 ㅤ✦ㅤ[@Jeverus](https://github.com/Jeverus)ㅤis The Tempest'sㅤSlasherㅤ(*FORSAKEN*)<br>
-ㅤ✦ㅤ[@inhumane-me](https://github.com/inhumane-me)ㅤis The Tempest'sㅤKatieBㅤ(*MINECRAFT YOUTUBER*)<br>
+ㅤ✦ㅤ[@inhumane-me](https://github.com/inhumane-me)ㅤis The Tempest'sㅤKatieBㅤ(*MINECRAFT CONTENT CREATOR*)<br>
 ㅤ✦ㅤ[@mydigitalescape](https://github.com/mydigitalescape)ㅤis The Tempest'sㅤRobert Chaseㅤ(*HOUSE MD*)<br>
 ㅤ✦ㅤ[@FISHTHESEAS](https://github.com/FISHTHESEAS)ㅤis The Tempest'sㅤDr. Montyㅤ(*FISCH*)<br>
 ㅤ✦ㅤ[@sicklyrose](https://github.com/sicklyrose)ㅤis The Tempest'sㅤRyūnosuke Akutagawaㅤ(*BUNGO STRAY DOGS*)<br>
-ㅤ✦ㅤ[@PLANETLORDD](https://github.com/PLANETLORDD)ㅤis The Tempest'sㅤPlanetLordㅤ(*MINECRAFT YOUTUBER*)<br>
+ㅤ✦ㅤ[@PLANETLORDD](https://github.com/PLANETLORDD)ㅤis The Tempest'sㅤPlanetLordㅤ(*MINECRAFT CONTENT CREATOR*)<br>
 ㅤ✦ㅤ[@aliceinwonderIand](https://github.com/aliceinwonderIand)ㅤis The Tempest'sㅤAliceㅤ(*ALICE IN WONDERLAND*)<br>
 ㅤ✦ㅤ[@hauntedarchives](https://github.com/hauntedarchives)ㅤis The Tempest'sㅤBrandon6875935ㅤ(*BRANDON WORKS*)<br>
 ㅤ✦ㅤ[@futuristic-maniac](https://github.com/futuristic-maniac)ㅤis The Tempest'sㅤNagito Komaedaㅤ(*DANGANRONPA*)<br>
@@ -289,7 +289,7 @@ CHARACTER NOMINATIONS START HERE
 ㅤ✦ㅤ[@xnosferatu](https://github.com/xnosferatu)ㅤis The Tempest'sㅤNosferatuㅤ(*FORSAKEN*)<br>
 ㅤ✦ㅤ[@rvffled](https://github.com/rvffled)ㅤis The Tempest'sㅤSwap!Spamtonㅤ(*DELTARUNE, AU BY @DIIONYSAN*)<br>
 ㅤ✦ㅤ[@pirate-freak](https://github.com/pirate-freak)ㅤis The Tempest'sㅤJack Sparrowㅤ(*PIRATES OF THE CARIBBEAN*)<br>
-ㅤ✦ㅤ[@Yawnying](https://github.com/Yawnying)ㅤis The Tempest'sㅤTechnobladeㅤ(*MINECRAFT YOUTUBER*)<br>
+ㅤ✦ㅤ[@Yawnying](https://github.com/Yawnying)ㅤis The Tempest'sㅤTechnobladeㅤ(*MINECRAFT CONTENT CREATOR*)<br>
 ㅤ✦ㅤ[@FORENSIC-AUTOPSY](https://github.com/FORENSIC-AUTOPSY)ㅤis The Tempest'sㅤBoothillㅤ(*HONKAI: STAR RAIL*)<br>
 ㅤ✦ㅤ[@sasukyo](https://github.com/sasukyo)ㅤis The Tempest'sㅤSasuke Uchihaㅤ(*NARUTO*)<br>
 ㅤ✦ㅤ[@chiyokoz](https://github.com/chiyokoz)ㅤis The Tempest'sㅤVentiㅤ(*GENSHIN IMPACT*)<br>
@@ -325,7 +325,7 @@ CHARACTER NOMINATIONS START HERE
 ㅤ✦ㅤ[@9thharbinger](https://github.com/9thharbinger)ㅤis The Tempest'sㅤJavier Escuellaㅤ(*RED DEAD REDEMPTION*)<br>
 ㅤ✦ㅤ[@A-ReGect](https://github.com/A-ReGect)ㅤis The Tempest'sㅤMiami Mortyㅤ(*RICK AND MORTY*)<br>
 ㅤ✦ㅤ[@6-bloodhound-6](https://github.com/6-bloodhound-6)ㅤis The Tempest'sㅤThomasㅤ(*^_^/HAPPY WORLD WITH HAPPY PEOPLE*)<br>
-ㅤ✦ㅤ[@pupmikaw](https://github.com/pupmikaw)ㅤis The Tempest'sㅤJamatoPㅤ(*MINECRAFT YOUTUBER*)<br>
+ㅤ✦ㅤ[@pupmikaw](https://github.com/pupmikaw)ㅤis The Tempest'sㅤJamatoPㅤ(*MINECRAFT CONTENT CREATOR*)<br>
 ㅤ✦ㅤ[@albonalmond](https://github.com/albonalmond)ㅤis The Tempest'sㅤAlex Albonㅤ(*FORUMA ONE*)<br>
 ㅤ✦ㅤ[@dr-vanta](https://github.com/dr-vanta)ㅤis The Tempest'sㅤDr. Vantaㅤ(*LOOMIAN LEGACY*)<br>
 ㅤ✦ㅤ[@junk-halo](https://github.com/junk-halo)ㅤis The Tempest'sㅤKyle Rayner/Green Lanternㅤ(*DC UNIVERSE*)<br>
@@ -335,13 +335,13 @@ CHARACTER NOMINATIONS START HERE
 ㅤ✦ㅤ[@PIanetlords](https://github.com/PIanetlords)ㅤis The Tempest'sㅤBrightEyesㅤ(*ROBLOX*)<br>
 ㅤ✦ㅤ[@TONEEDEAFF](https://github.com/TONEEDEAFF)ㅤis The Tempest'sㅤReaperㅤ(*OVERWATCH*)<br>
 ㅤ✦ㅤ[@Sleeplesseden](https://github.com/Sleeplesseden)ㅤis The Tempest'sㅤMydeimosㅤ(*HONKAI: STAR RAIL*)<br>
-ㅤ✦ㅤ[@pupkang](https://github.com/pupkang)ㅤis The Tempest'sㅤEvilfies/Evil Wifiesㅤ(*MINECRAFT YOUTUBER*)<br>
+ㅤ✦ㅤ[@pupkang](https://github.com/pupkang)ㅤis The Tempest'sㅤEvilfies/Evil Wifiesㅤ(*MINECRAFT CONTENT CREATOR*)<br>
 ㅤ✦ㅤ[@sea-shantyyy](https://github.com/sea-shantyyy)ㅤis The Tempest'sㅤSonOfSevenlessㅤ(*ROBLOX*)<br>
 ㅤ✦ㅤ[@RadiantCity](https://github.com/RadiantCity)ㅤis The Tempest'sㅤIqieㅤ(*INSOMNIACKS*)<br>
 ㅤ✦ㅤ[@blindidolworship](https://github.com/blindidolworship)ㅤis The Tempest'sㅤWallterㅤ(*REGRETEVATOR*)<br>
 ㅤ✦ㅤ[@Crazybloxer](https://github.com/Crazybloxer)ㅤis The Tempest'sㅤScarletㅤ(*FLOOD ESCAPE 2*)<br>
 ㅤ✦ㅤ[@Enveiled](https://github.com/Enveiled)ㅤis The Tempest'sㅤGhost Face/Danny Johnsonㅤ(*DEAD BY DAYLIGHT*)<br>
-ㅤ✦ㅤ[@minutes-tech](https://github.com/minutes-tech)ㅤis The Tempest'sㅤMinuteTechㅤ(*MINECRAFT YOUTUBER*)<br>
+ㅤ✦ㅤ[@minutes-tech](https://github.com/minutes-tech)ㅤis The Tempest'sㅤMinuteTechㅤ(*MINECRAFT CONTENT CREATOR*)<br>
 ㅤ✦ㅤ[@wes-borland](https://github.com/wes-borland)ㅤis The Tempest'sㅤWes Borlandㅤ(*LIMP BIZKIT, BAND*)<br>
 ㅤ✦ㅤ[@bullethound](https://github.com/bullethound)ㅤis The Tempest'sㅤJohn "Soap" MacTavishㅤ(*CALL OF DUTY*)<br>
 ㅤ✦ㅤ[@fruitsaIad](https://github.com/fruitsaIad)ㅤis The Tempest'sㅤMr. Puzzlesㅤ(*SMG4*)<br>
@@ -413,9 +413,9 @@ CHARACTER NOMINATIONS START HERE
 ㅤ✦ㅤ[@chIoroform](https://github.com/chIoroform)ㅤis The Tempest'sㅤStephen Strange/Doctor Strangeㅤ(*MARVEL*)<br>
 ㅤ✦ㅤ[@TerminalCapri](https://github.com/TerminalCapri)ㅤis The Tempest'sㅤGamzee Makaraㅤ(*HOMESTUCK*)<br>
 ㅤ✦ㅤ[@bxlletsandbats](https://github.com/bxlletsandbats)ㅤis The Tempest'sㅤGerard Wayㅤ(*MY CHEMICAL ROMANCE, BAND*)<br>
-ㅤ✦ㅤ[@princezammies](https://github.com/princezammies)ㅤis The Tempest'sㅤRed-Haired Shanksㅤ(*ONE PIECE*)<br>
+ㅤ✦ㅤ[@juhnbaek](https://github.com/juhnbaek)ㅤis The Tempest'sㅤRed-Haired Shanksㅤ(*ONE PIECE*)<br>
 ㅤ✦ㅤ[@s6toru](https://github.com/s6toru)ㅤis The Tempest'sㅤSatoru Gojiㅤ(*JUJUTSU KAISEN*)<br>
-ㅤ✦ㅤ[@sa9arata](https://github.com/sa9arata)ㅤis The Tempest'sㅤSaparataㅤ(*MINECRAFT YOUTUBER*)<br>
+ㅤ✦ㅤ[@sa9arata](https://github.com/sa9arata)ㅤis The Tempest'sㅤSaparataㅤ(*MINECRAFT CONTENT CREATOR*)<br>
 ㅤ✦ㅤ[@ruskaromas](https://github.com/ruskaromas)ㅤis The Tempest'sㅤPatrick Janeㅤ(*THE MENTALIST*)<br>
 ㅤ✦ㅤ[@altruistdeviil](https://github.com/altruistdeviil)ㅤis The Tempest'sㅤMisaki Katsuoㅤ(*KILLER CHAT!*)<br>
 ㅤ✦ㅤ[@fourthdoctor](https://github.com/fourthdoctor)ㅤis The Tempest'sㅤThe Doctorㅤ(*DOCTOR WHO*)<br>
@@ -437,6 +437,11 @@ CHARACTER NOMINATIONS START HERE
 ㅤ✦ㅤ[@fallenssoul](https://github.com/fallenssoul)ㅤis The Tempest'sㅤCharaㅤ(*UNDERTALE*)<br>
 ㅤ✦ㅤ[@cwtepup](https://github.com/cwtepup)ㅤis The Tempest'sㅤRuined Beauty Mikuㅤ(*VOCALOID*)<br>
 ㅤ✦ㅤ[@spangledman](https://github.com/spangledman)ㅤis The Tempest'sㅤSteven Rogers/Captain Americaㅤ(*MARVEL*)<br>
+ㅤ✦ㅤ[@fiilthydog](https://github.com/fiilthydog)ㅤis The Tempest'sㅤDiego Brandoㅤ(*JOJO'S BIZZARRE ADVENTURE*)<br>
+ㅤ✦ㅤ[@R0DRICK-HEFFLEY](https://github.com/R0DRICK-HEFFLEY)ㅤis The Tempest'sㅤYuki Tsunodaㅤ(*FORMULA ONE*)<br>
+ㅤ✦ㅤ[@CherrieJam](https://github.com/CherrieJam)ㅤis The Tempest'sㅤWindbladeㅤ(*TRANSFORMERS*)<br>
+ㅤ✦ㅤ[@T-wenty-four](https://github.com/T-wenty-four)ㅤis The Tempest'sㅤGroxMCㅤ(*MINECRAFT CONTENT CREATOR*)<br>
+ㅤ✦ㅤ[@hug0vlad](https://github.com/hug0vlad)ㅤis The Tempest'sㅤHugo Vladㅤ(*ZENLESS ZONE ZERO*)<br>
 
 <!---
 ㅤ✦ㅤ[@username](https://github.com/link)ㅤis The Tempest'sㅤCHARACTERㅤ(*SOURCE*)<br>
