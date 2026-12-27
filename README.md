@@ -11,10 +11,7 @@
 
 [DECEMBER IS HERE!]<br>
 Merry Christmas-Month and a soon-to-be Happy New Year to you all! And a wonderful time to those who do not celebrate.<br>
-You might have noticed The Voids and I have added a few... Jolly touches across the Nomination page in dedication to the holiday spirit.<br>
-Until December 24th, you have the ability to [visit ADMIN's personal ColorMyTree and spread some cheer](https://colormytree.me/2026/01KBBKB6ETGJY7QKCTZFPPJ16Z)!<br>
-
-Additionally, as to give myself space to celebrate my birthday (and Christmas), any requests that have been piling up since the 19th will be updated after December 25th.<br>
+You might have noticed The Voids and I have added a few... Jolly touches across the Nomination page in dedication to the holiday spirit. Our decorations will remain up until January 1st.<br>
 
 <div align="left">
 <details>
