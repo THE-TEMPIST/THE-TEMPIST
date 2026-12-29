@@ -105,7 +105,7 @@ NOMINATIONS START HERE
 <img src="https://files.catbox.moe/bgl7xy.png" width="~" height="50" alt="NO[LI]MINATIONS"><br>
 
 $\color{#858074}{\textsf{POPULAR PLAYERSㅤ(200+ FOLLOWERS)}}$<br>
-$\color{#CBC8C0}{\textsf{ㅤ✦ㅤ}}$ [@j777ckpot](https://github.com/j777ckpot)ㅤ[@8-baII](https://github.com/8-baII)ㅤ[@Gamblersi](https://github.com/Gamblersi)ㅤ[@seildirectory](https://github.com/seildirectory)ㅤ[@SONNELLINOENTHUSIAST](https://github.com/SONNELLINOENTHUSIAST)ㅤ[@recyclingcup](https://github.com/recyclingcup)ㅤ[@raddogs](https://github.com/raddogs)ㅤ[@AcxerSonnellino](https://github.com/AcxerSonnellino)ㅤ[@5orrows](https://github.com/5orrows)ㅤ[@Bigguykoi](https://github.com/Bigguykoi)ㅤ[@Worm-Farmer](https://github.com/Worm-Farmer)ㅤ[@weepinglilies](https://github.com/weepinglilies)ㅤ[@Chemicalshot](https://github.com/Chemicalshot)ㅤ[@burningsins](https://github.com/burningsins)ㅤ[@qnakin](https://github.com/qnakin)ㅤ[@star-employee](https://github.com/star-employee)ㅤ[@DYNAMIC-OPERATIVE-MOTHERBOARD](https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD)ㅤ[@newestalbum](https://github.com/newestalbum)ㅤ[@pupmikaw](https://github.com/pupmikaw)ㅤ[@pupkang](https://github.com/pupkang)ㅤ[@50Ocigarettes](https://github.com/50Ocigarettes)ㅤ[@viimsey](https://github.com/viimsey)ㅤ[@chick-habit](https://github.com/chick-habit)ㅤ[@QNAWZR](https://github.com/QNAWZR)ㅤ[@cwtepup](https://github.com/cwtepup)ㅤ[@nocturnuII](https://github.com/nocturnuII)ㅤ[@chipwhisp](https://github.com/chipwhisp)ㅤ[@nashiranova](https://github.com/nashiranova)ㅤ[@witherduo](https://github.com/witherduo)ㅤ[@strin-g](https://github.com/strin-g)ㅤ[@Xingqiukisser](https://github.com/Xingqiukisser)ㅤ[@B1TTER-PUPP3T](https://github.com/B1TTER-PUPP3T)ㅤ[@aftercigarettes](https://github.com/aftercigarettes)ㅤ[@kazutorawr](https://github.com/kazutorawr)ㅤ[@fiilthydog](https://github.com/fiilthydog)ㅤ[@self-deprecation](https://github.com/self-deprecation)<br>
+$\color{#CBC8C0}{\textsf{ㅤ✦ㅤ}}$ [@j777ckpot](https://github.com/j777ckpot)ㅤ[@8-baII](https://github.com/8-baII)ㅤ[@Gamblersi](https://github.com/Gamblersi)ㅤ[@seildirectory](https://github.com/seildirectory)ㅤ[@SONNELLINOENTHUSIAST](https://github.com/SONNELLINOENTHUSIAST)ㅤ[@recyclingcup](https://github.com/recyclingcup)ㅤ[@raddogs](https://github.com/raddogs)ㅤ[@AcxerSonnellino](https://github.com/AcxerSonnellino)ㅤ[@5orrows](https://github.com/5orrows)ㅤ[@Bigguykoi](https://github.com/Bigguykoi)ㅤ[@Worm-Farmer](https://github.com/Worm-Farmer)ㅤ[@weepinglilies](https://github.com/weepinglilies)ㅤ[@Chemicalshot](https://github.com/Chemicalshot)ㅤ[@burningsins](https://github.com/burningsins)ㅤ[@qnakin](https://github.com/qnakin)ㅤ[@star-employee](https://github.com/star-employee)ㅤ[@DYNAMIC-OPERATIVE-MOTHERBOARD](https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD)ㅤ[@newestalbum](https://github.com/newestalbum)ㅤ[@pupmikaw](https://github.com/pupmikaw)ㅤ[@pupkang](https://github.com/pupkang)ㅤ[@50Ocigarettes](https://github.com/50Ocigarettes)ㅤ[@viimsey](https://github.com/viimsey)ㅤ[@chick-habit](https://github.com/chick-habit)ㅤ[@QNAWZR](https://github.com/QNAWZR)ㅤ[@cwtepup](https://github.com/cwtepup)ㅤ[@nocturnuII](https://github.com/nocturnuII)ㅤ[@chipwhisp](https://github.com/chipwhisp)ㅤ[@nashiranova](https://github.com/nashiranova)ㅤ[@witherduo](https://github.com/witherduo)ㅤ[@strin-g](https://github.com/strin-g)ㅤ[@Xingqiukisser](https://github.com/Xingqiukisser)ㅤ[@B1TTER-PUPP3T](https://github.com/B1TTER-PUPP3T)ㅤ[@aftercigarettes](https://github.com/aftercigarettes)ㅤ[@kazutorawr](https://github.com/kazutorawr)ㅤ[@fiilthydog](https://github.com/fiilthydog)ㅤ[@self-deprecation](https://github.com/self-deprecation)ㅤ[@hatreddirector](https://github.com/hatreddirector)<br>
 <p align="right">
 <img src="https://files.catbox.moe/938ahk.gif" width="450" height="~" align="right" alt="NOLI"><br>
 </p>
@@ -311,7 +311,7 @@ CHARACTER NOMINATIONS START HERE
 ㅤ✦ㅤ[@newestalbum](https://github.com/newestalbum)ㅤis The Tempest'sㅤHomelanderㅤ(*THE BOYS*)<br>
 ㅤ✦ㅤ[@kursein](https://github.com/kursein)ㅤis The Tempest'sㅤAzulaㅤ(*AVATAR*)<br>
 ㅤ✦ㅤ[@TheLongLongHoliday](https://github.com/TheLongLongHoliday)ㅤis The Tempest'sㅤLt. Commander Dataㅤ(*STAR TREK*)<br>
-ㅤ✦ㅤ[@self-deprecation](https://github.com/self-deprecation)ㅤis The Tempest'sㅤJun Hanㅤ(*XDINARY HEROES*)<br>
+ㅤ✦ㅤ[@self-deprecation](https://github.com/self-deprecation)ㅤis The Tempest'sㅤGyro Zeppeliㅤ(*JOJO'S BIZZARRE ADVENTURES*)<br>
 ㅤ✦ㅤ[@dantestheonefr](https://github.com/dantestheonefr)ㅤis The Tempest'sㅤDanteㅤ(*DEVIL MAY CRY*)<br>
 ㅤ✦ㅤ[@sea-sick](https://github.com/sea-sick)ㅤis The Tempest'sㅤ2-Dㅤ(*GORILLAZ*)<br>
 ㅤ✦ㅤ[@RoxXDark](https://github.com/RoxXDark)ㅤis The Tempest'sㅤRossㅤ(*SPOOKY MONTH*)<br>
@@ -448,6 +448,12 @@ CHARACTER NOMINATIONS START HERE
 ㅤ✦ㅤ[@courtofgotham](https://github.com/courtofgotham)ㅤis The Tempest'sㅤGotham Cityㅤ(*DC UNIVERSE*)<br>
 ㅤ✦ㅤ[@dollelune](https://github.com/dollelune)ㅤis The Tempest'sㅤKei Tsukishimaㅤ(*HAIKYU!!*)<br>
 ㅤ✦ㅤ[@saiiyori](https://github.com/saiiyori)ㅤis The Tempest'sㅤWendy Testaburgerㅤ(*SOUTH PARK*)<br>
+ㅤ✦ㅤ[@rodoIfo](https://github.com/rodoIfo)ㅤis The Tempest'sㅤJaxㅤ(*THE AMAZING DIGITAL CIRCUS*)<br>
+ㅤ✦ㅤ[@nshoe-X3](https://github.com/nshoe-X3)ㅤis The Tempest'sㅤPomniㅤ(*THE AMAZING DIGITAL CIRCUS*)<br>
+ㅤ✦ㅤ[@piso4](https://github.com/piso4)ㅤis The Tempest'sㅤCoy Pisoㅤ(*BUNCH OF FRIENDS*)<br>
+ㅤ✦ㅤ[@hatreddirector](https://github.com/hatreddirector)ㅤis The Tempest'sㅤToki Wartoothㅤ(*METALOCALYPSE*)<br>
+ㅤ✦ㅤ[@cozywarmth](https://github.com/cozywarmth)ㅤis The Tempest'sㅤAventurineㅤ(*HONKAI: STAR RAIL*)<br>
+ㅤ✦ㅤ[@futurestarkasa](https://github.com/futurestarkasa)ㅤis The Tempest'sㅤTenma Tsukasaㅤ(*PROJECT SEKAI: COLORFUL STAGE!*)<br>
 
 <!---
 ㅤ✦ㅤ[@username](https://github.com/link)ㅤis The Tempest'sㅤCHARACTERㅤ(*SOURCE*)<br>
